@@ -1,0 +1,4 @@
+cod_grupo,grupo_transporte,grupo,categoria,unidade
+EST,Grupo Estrutural,Estrutural,Ônibus urbano,passageiros/mês
+ART,Grupo Local de Articulação Regional,Articulação regional,Ônibus urbano,passageiros/mês
+DIS,Grupo Local de Distribuição,Distribuição,Ônibus urbano,passageiros/mês
